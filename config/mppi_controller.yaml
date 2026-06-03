@@ -1,0 +1,28 @@
+controller_server:
+  ros__parameters:
+    controller_plugins: ["MPPI"]
+
+    MPPI:
+      plugin: "mppi_controller::MPPIController"
+      batch_size: 800
+      time_steps: 40
+      model_dt: 0.05
+      temperature: 0.3
+      gamma: 0.015
+
+      vx_std: 0.25
+      wz_std: 0.45
+      vx_max: 0.6
+      vx_min: -0.2
+      wz_max: 1.4
+
+      path_weight: 6.0
+      goal_weight: 10.0
+      heading_weight: 1.5
+      obstacle_weight: 20.0
+      control_weight: 0.1
+      smooth_weight: 0.15
+
+      prune_distance: 1.5
+      goal_tolerance: 0.15
+      max_costmap_cost: 252.0

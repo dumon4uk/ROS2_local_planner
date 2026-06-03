@@ -1,0 +1,14 @@
+<class_libraries>
+  <library path="mppi_controller">
+    <class
+      type="anya_global_planner::AnyaGlobalPlanner"
+      base_class_type="nav2_core::GlobalPlanner">
+      <description>Any-angle global planner inspired by the ANYA project.</description>
+    </class>
+    <class
+      type="mppi_controller::MPPIController"
+      base_class_type="nav2_core::Controller">
+      <description>Classic Model Predictive Path Integral local controller.</description>
+    </class>
+  </library>
+</class_libraries>
